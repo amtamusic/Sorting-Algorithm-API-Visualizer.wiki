@@ -9,3 +9,7 @@ Supported Algorithms so far are:
 3. Insertion Sort
 4. Merge Sort
 5. Quick Sort
+
+Visualization UI:
+
+Additionally to endpoints for processing each algorithm visualization has also been added using ThymeLeaf to all users to follow step by step how each algorithm sorts.
