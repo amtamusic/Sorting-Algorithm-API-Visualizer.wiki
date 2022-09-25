@@ -12,4 +12,4 @@ Supported Algorithms so far are:
 
 Visualization UI:
 
-Additionally to endpoints for processing each algorithm visualization has also been added using ThymeLeaf to all users to follow step by step how each algorithm sorts.
+Additionally to endpoints for processing each algorithm visualization has also been added using Thyme Leaf to allow users to follow step by step how each algorithm sorts.
