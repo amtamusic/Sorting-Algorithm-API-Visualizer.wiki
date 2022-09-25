@@ -4,4 +4,8 @@ This API will provide a quick way to sort data using different algorithms. The p
 
 Supported Algorithms so far are:
 
-1. Bubble Sort
+1. Selection Sort
+2. Bubble Sort
+3. Insertion Sort
+4. Merge Sort
+5. Quick Sort
